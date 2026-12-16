@@ -72,8 +72,8 @@ export async function checkAndSendExpiryNotifications(
 
     new Notification(title, {
       body,
-      icon: '/pwa-192x192.png',
-      badge: '/icon.svg',
+      icon: `${import.meta.env.BASE_URL}pwa-192x192.png`,
+      badge: `${import.meta.env.BASE_URL}icon.svg`,
       tag: 'scan2save-expiry-reminder',
     });
 
